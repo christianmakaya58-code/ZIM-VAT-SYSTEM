@@ -1,0 +1,11 @@
+transaction_id,date,type,description,amount,amount_includes_vat,vat_category,vat_rate,input_claim,invoice_valid,invoice_date,taxable_use_pct,adjustment_output,adjustment_input,vat_withheld,imported_service,currency,notes
+S001,2026-08-02,sale,Local standard-rated sale,10000,False,standard,,True,True,2026-08-02,100,0,0,0,False,USD,
+S002,2026-08-04,sale,Zero-rated supply,2500,False,zero,,True,True,2026-08-04,100,0,0,0,False,USD,
+S003,2026-08-08,sale,10% export supply,5000,False,10_export,,True,True,2026-08-08,100,0,0,0,False,USD,
+P001,2026-08-05,purchase,Trading inventory,5750,True,standard,,True,True,2026-08-05,100,0,0,0,False,USD,
+P002,2026-08-10,purchase,Exempt bank charge,500,False,exempt,,True,True,2026-08-10,100,0,0,0,False,USD,
+P003,2026-08-12,asset,Business equipment,2300,True,standard,,True,True,2026-08-12,80,0,0,0,False,USD,80% taxable use
+A001,2026-08-15,sale,Credit note / output adjustment,-1000,False,standard,,True,True,2026-08-15,100,-155,0,0,False,USD,Output adjustment from credit note
+A002,2026-08-18,purchase,Supplier debit note,500,False,standard,,True,True,2026-08-18,100,0,77.5,0,False,USD,Input adjustment
+W001,2026-08-20,sale,VAT withheld by appointed agent,2000,False,standard,,True,True,2026-08-20,100,0,0,31,False,USD,Withholding credit
+I001,2026-08-22,purchase,Imported professional service,1000,False,standard,,True,True,2026-08-22,100,0,0,0,True,USD,Reverse charge
